@@ -1,0 +1,1103 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lord Cromer & Jamal Uddin Afghani</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Hind Siliguri',sans-serif;
+background:
+linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.8)),
+url('https://images.unsplash.com/photo-1524499982521-1ffd58dd89ea?q=80&w=1600');
+background-size:cover;
+background-attachment:fixed;
+color:white;
+overflow-x:hidden;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:30px;
+position:relative;
+}
+
+.hero h1{
+font-size:70px;
+background:linear-gradient(to right,#00f5ff,#ffd700,#ff4d6d);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+animation: glow 3s infinite alternate;
+}
+
+.hero p{
+font-size:22px;
+max-width:900px;
+line-height:1.8;
+margin-top:20px;
+color:#ddd;
+}
+
+@keyframes glow{
+from{
+filter:drop-shadow(0 0 10px cyan);
+}
+to{
+filter:drop-shadow(0 0 30px gold);
+}
+}
+
+/* floating stars */
+
+.stars{
+position:absolute;
+width:100%;
+height:100%;
+overflow:hidden;
+z-index:-1;
+}
+
+.star{
+position:absolute;
+width:4px;
+height:4px;
+background:white;
+border-radius:50%;
+animation: float 8s linear infinite;
+}
+
+@keyframes float{
+0%{
+transform:translateY(100vh);
+opacity:0;
+}
+100%{
+transform:translateY(-100vh);
+opacity:1;
+}
+}
+
+/* NAV */
+
+nav{
+position:sticky;
+top:0;
+background:rgba(0,0,0,0.7);
+backdrop-filter:blur(10px);
+padding:15px;
+display:flex;
+justify-content:center;
+gap:20px;
+z-index:999;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+padding:10px 20px;
+border-radius:30px;
+transition:0.3s;
+}
+
+nav a:hover{
+background:cyan;
+color:black;
+}
+
+/* SECTION */
+
+section{
+padding:80px 10%;
+}
+
+.title{
+font-size:45px;
+margin-bottom:30px;
+color:#00f5ff;
+text-shadow:0 0 20px cyan;
+}
+
+/* CARD */
+
+.card{
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(12px);
+padding:30px;
+border-radius:30px;
+margin-bottom:40px;
+box-shadow:0 0 30px rgba(0,255,255,0.1);
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-10px) scale(1.01);
+box-shadow:0 0 50px rgba(255,255,255,0.2);
+}
+
+.card h3{
+font-size:35px;
+margin-bottom:20px;
+color:#ffd700;
+}
+
+.card p, li{
+font-size:20px;
+line-height:2;
+color:#f1f1f1;
+}
+
+ul{
+padding-left:25px;
+}
+
+/* TIMELINE */
+
+.timeline{
+position:relative;
+margin-top:40px;
+}
+
+.timeline::before{
+content:'';
+position:absolute;
+left:50%;
+width:4px;
+height:100%;
+background:cyan;
+transform:translateX(-50%);
+}
+
+.event{
+width:45%;
+padding:20px;
+background:rgba(255,255,255,0.07);
+margin:20px 0;
+border-radius:20px;
+position:relative;
+}
+
+.event:nth-child(odd){
+left:0;
+}
+
+.event:nth-child(even){
+left:55%;
+}
+
+.event h4{
+color:#00f5ff;
+margin-bottom:10px;
+}
+
+/* COMPARISON */
+
+.compare{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:30px;
+}
+
+.compare-box{
+padding:30px;
+border-radius:25px;
+background:rgba(255,255,255,0.08);
+}
+
+/* CARTOON */
+
+.cartoon{
+display:flex;
+justify-content:space-around;
+align-items:center;
+flex-wrap:wrap;
+margin-top:50px;
+}
+
+.character{
+text-align:center;
+}
+
+.face{
+width:170px;
+height:170px;
+border-radius:50%;
+background:linear-gradient(to bottom,#ffe0b2,#ffcc80);
+position:relative;
+margin:auto;
+box-shadow:0 0 30px rgba(255,255,255,0.2);
+}
+
+.eye{
+width:15px;
+height:15px;
+background:black;
+border-radius:50%;
+position:absolute;
+top:60px;
+}
+
+.eye.left{
+left:45px;
+}
+
+.eye.right{
+right:45px;
+}
+
+.mouth{
+width:60px;
+height:20px;
+border-bottom:5px solid black;
+border-radius:50%;
+position:absolute;
+bottom:40px;
+left:55px;
+}
+
+.name{
+margin-top:20px;
+font-size:28px;
+color:#ffd700;
+}
+
+/* QUIZ */
+
+.quiz{
+background:rgba(255,255,255,0.08);
+padding:40px;
+border-radius:30px;
+text-align:center;
+}
+
+.quiz h3{
+font-size:35px;
+margin-bottom:20px;
+}
+
+button{
+padding:15px 30px;
+border:none;
+margin:10px;
+border-radius:50px;
+font-size:18px;
+cursor:pointer;
+background:linear-gradient(to right,cyan,gold);
+font-weight:bold;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.1);
+}
+
+/* FOOTER */
+
+footer{
+padding:60px;
+text-align:center;
+background:black;
+font-size:18px;
+color:#aaa;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+.hero h1{
+font-size:45px;
+}
+
+.compare{
+grid-template-columns:1fr;
+}
+
+.timeline::before{
+left:20px;
+}
+
+.event{
+width:90%;
+left:40px !important;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<div class="hero">
+
+<h1>🌍 Lord Cromer & Jamal Uddin Afghani</h1>
+
+<p>
+সাম্রাজ্যবাদ বনাম জাগরণ ✨ <br>
+একদিকে ব্রিটিশ শাসনের প্রতীক লর্ড ক্রমার,
+অন্যদিকে মুসলিম বিশ্বের বুদ্ধিবৃত্তিক ও রাজনৈতিক জাগরণের অগ্রদূত জামাল উদ্দিন আফগানী।
+</p>
+
+</div>
+
+<nav>
+<a href="#cromer">Lord Cromer</a>
+<a href="#afghani">Afghani</a>
+<a href="#timeline">Timeline</a>
+<a href="#compare">Comparison</a>
+<a href="#quiz">Quiz</a>
+</nav>
+
+<!-- LORD CROMER -->
+
+<section id="cromer">
+
+<h2 class="title">👑 Lord Cromer</h2>
+
+<div class="card">
+
+<h3>কে ছিলেন?</h3>
+
+<p>
+লর্ড ক্রমার (Evelyn Baring) ছিলেন ব্রিটিশ সাম্রাজ্যের অন্যতম শক্তিশালী প্রশাসক।
+১৮৮৩–১৯০৭ সাল পর্যন্ত তিনি মিশরের প্রকৃত শাসক ছিলেন।
+তাকে “অঘোষিত রাজা” বলা হতো।
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>💰 অর্থনৈতিক সংস্কার</h3>
+
+<ul>
+
+<li>কর ব্যবস্থার আধুনিকীকরণ করেন</li>
+
+<li>নীল নদের সেচ ব্যবস্থা উন্নত করেন</li>
+
+<li>তুলা উৎপাদন বৃদ্ধি করেন</li>
+
+<li>মিশরের ঋণ নিয়ন্ত্রণে আনেন</li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h3>⚔️ সাম্রাজ্যবাদী মানসিকতা</h3>
+
+<p>
+তিনি বিশ্বাস করতেন ইউরোপীয়রা শ্রেষ্ঠ এবং প্রাচ্যের মানুষ স্বশাসনের যোগ্য নয়।
+এই মনোভাবের কারণে মিশরের জাতীয়তাবাদীরা তাকে ঘৃণা করত।
+</p>
+
+</div>
+
+</section>
+
+<!-- AFGHANI -->
+
+<section id="afghani">
+
+<h2 class="title">🔥 Jamal Uddin Afghani</h2>
+
+<div class="card">
+
+<h3>🌟 মুসলিম জাগরণের নায়ক</h3>
+
+<p>
+জামাল উদ্দিন আফগানী ছিলেন আধুনিক ইসলামী পুনর্জাগরণের প্রধান চিন্তাবিদ।
+তিনি মুসলিমদের বিজ্ঞান, শিক্ষা ও ঐক্যের পথে আহ্বান জানান।
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>🧠 প্রধান অবদান</h3>
+
+<ul>
+
+<li>প্যান ইসলামিজম প্রচার</li>
+
+<li>ব্রিটিশবিরোধী চেতনা গড়ে তোলা</li>
+
+<li>আল উরোয়াতুল উসকা পত্রিকা প্রকাশ</li>
+
+<li>মুসলিমদের বিজ্ঞান শিক্ষার আহ্বান</li>
+
+<li>জাতীয়তাবাদী নেতা তৈরি</li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h3>🌍 বিভিন্ন দেশে প্রভাব</h3>
+
+<p>
+তিনি মিশর, ইরান, ভারত ও তুরস্কে ভ্রমণ করে রাজনৈতিক জাগরণ সৃষ্টি করেন।
+তার চিন্তা থেকেই পরবর্তী জাতীয়তাবাদী আন্দোলনের জন্ম হয়।
+</p>
+
+</div>
+
+</section>
+
+<!-- TIMELINE -->
+
+<section id="timeline">
+
+<h2 class="title">📜 Historical Timeline</h2>
+
+<div class="timeline">
+
+<div class="event">
+<h4>১৮৭১</h4>
+<p>আফগানী মিশরে আগমন করেন</p>
+</div>
+
+<div class="event">
+<h4>১৮৮৩</h4>
+<p>লর্ড ক্রমার মিশরের কনসাল জেনারেল হন</p>
+</div>
+
+<div class="event">
+<h4>১৮৮৪</h4>
+<p>আল উরোয়াতুল উসকা প্রকাশ</p>
+</div>
+
+<div class="event">
+<h4>১৯০৭</h4>
+<p>লর্ড ক্রমারের শাসনের সমাপ্তি</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- CARTOON -->
+
+<section>
+
+<h2 class="title">🎭 Cartoon Learning Zone</h2>
+
+<div class="cartoon">
+
+<div class="character">
+
+<div class="face">
+<div class="eye left"></div>
+<div class="eye right"></div>
+<div class="mouth"></div>
+</div>
+
+<div class="name">👑 Lord Cromer</div>
+
+</div>
+
+<div class="character">
+
+<div class="face" style="background:linear-gradient(to bottom,#dcedc8,#aed581)">
+<div class="eye left"></div>
+<div class="eye right"></div>
+<div class="mouth"></div>
+</div>
+
+<div class="name">🔥 Afghani</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- COMPARISON -->
+
+<section id="compare">
+
+<h2 class="title">⚖️ Comparison</h2>
+
+<div class="compare">
+
+<div class="compare-box">
+
+<h3>👑 Lord Cromer</h3>
+
+<ul>
+<li>সাম্রাজ্যবাদী</li>
+<li>ব্রিটিশ শাসক</li>
+<li>অর্থনৈতিক সংস্কার</li>
+<li>মিশরের স্বাধীনতার বিরোধী</li>
+</ul>
+
+</div>
+
+<div class="compare-box">
+
+<h3>🔥 Afghani</h3>
+
+<ul>
+<li>স্বাধীনতার প্রবক্তা</li>
+<li>মুসলিম ঐক্যের ডাক</li>
+<li>বুদ্ধিবৃত্তিক জাগরণ</li>
+<li>সাম্রাজ্যবাদ বিরোধী</li>
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- QUIZ -->
+
+<section id="quiz">
+
+<h2 class="title">🧩 Memory Quiz</h2>
+
+<div class="quiz">
+
+<h3>Who was called the “Unofficial King of Egypt”?</h3>
+
+<button onclick="alert('✅ Correct! Lord Cromer')">
+Lord Cromer
+</button>
+
+<button onclick="alert('❌ Wrong Answer')">
+Afghani
+</button>
+
+<br><br>
+
+<h3>Who inspired Pan-Islamism?</h3>
+
+<button onclick="alert('✅ Correct! Jamal Uddin Afghani')">
+Afghani
+</button>
+
+<button onclick="alert('❌ Wrong Answer')">
+Lord Cromer
+</button>
+
+</div>
+
+</section>
+
+<footer>
+
+🌌 Designed for Deep Learning + Fast Memorization <br>
+Aesthetic Historical Universe ✨
+
+</footer>
+
+<script>
+
+/* stars */
+
+for(let i=0;i<120;i++){
+
+let star=document.createElement('div');
+
+star.classList.add('star');
+
+star.style.left=Math.random()*100+'%';
+
+star.style.animationDuration=(Math.random()*5+3)+'s';
+
+star.style.opacity=Math.random();
+
+document.querySelector('.stars').appendChild(star);
+
+}
+
+</script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>মিশরে ব্রিটিশ প্রশাসন | ১৮৮২–১৯২২</title>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Cinzel+Decorative:wght@400;700;900&family=Noto+Serif+Bengali:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --navy: #0a1628;
+            --gold: #c9a959;
+            --gold-dim: #8b7a3c;
+            --sand: #d4b896;
+            --dark-teal: #1a5c5c;
+            --light-teal: #3a8a8a;
+            --cream: #fdf5e6;
+            --rust: #8b4513;
+            --shadow: 0 18px 45px rgba(0, 0, 0, 0.5);
+            --border: 1px solid rgba(201, 169, 89, 0.35);
+            --radius: 22px;
+            --transition: all 0.35s cubic-bezier(0.25, 0.8, 0.25, 1.2);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Hind Siliguri', 'Noto Serif Bengali', sans-serif;
+            background: #0a0f14;
+            color: #e8e0d0;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+            line-height: 1.75;
+        }
+
+        ::-webkit-scrollbar { width: 7px; }
+        ::-webkit-scrollbar-track { background: #0a1628; }
+        ::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 7px; }
+
+        /* ব্যাকগ্রাউন্ড প্যাটার্ন */
+        .bg-pattern {
+            position: fixed; inset: 0; pointer-events: none; z-index: 0; opacity: 0.04;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100'%3E%3Cpath d='M20,20 L80,20 L80,80 L20,80 Z' fill='none' stroke='%23c9a959' stroke-width='0.5'/%3E%3Ccircle cx='50' cy='50' r='10' fill='none' stroke='%233a8a8a' stroke-width='0.5'/%3E%3C/svg%3E");
+            background-size: 100px 100px;
+        }
+
+        /* নেভিগেশন */
+        .nav {
+            position: fixed; top: 0; width: 100%; z-index: 1000;
+            background: rgba(10, 22, 40, 0.92); backdrop-filter: blur(18px);
+            border-bottom: 2px solid rgba(201, 169, 89, 0.4);
+            box-shadow: 0 6px 30px rgba(0,0,0,0.5);
+        }
+        .nav-inner {
+            max-width: 1350px; margin: 0 auto; display: flex; justify-content: space-between;
+            align-items: center; padding: 13px 30px; flex-wrap: wrap; gap: 14px;
+        }
+        .nav-brand {
+            font-family: 'Cinzel Decorative', cursive; font-size: 1.5rem; font-weight: 900;
+            background: linear-gradient(135deg, #c9a959, #d4b896, #8b7a3c);
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+            letter-spacing: 1px;
+        }
+        .nav-links { display: flex; gap: 8px; flex-wrap: wrap; }
+        .nav-links a {
+            color: #c5bda0; text-decoration: none; font-weight: 600; font-size: 0.9rem;
+            padding: 7px 15px; border-radius: 25px; transition: var(--transition);
+            border: 1px solid transparent; font-family: 'Cinzel Decorative', cursive; letter-spacing: 0.4px;
+        }
+        .nav-links a:hover, .nav-links a.active {
+            border-color: var(--gold); color: #f0d68a; background: rgba(201,169,89,0.08);
+            box-shadow: 0 0 15px rgba(201,169,89,0.2); transform: translateY(-2px);
+        }
+
+        /* সেকশন */
+        .section {
+            min-height: 100vh; padding: 120px 22px 50px; display: flex; flex-direction: column;
+            align-items: center; position: relative; z-index: 1;
+        }
+        .badge {
+            background: rgba(201,169,89,0.1); border: 1px solid rgba(201,169,89,0.3);
+            border-radius: 50px; padding: 5px 18px; font-size: 0.8rem; color: #f0d68a;
+            letter-spacing: 2px; text-transform: uppercase; margin-bottom: 10px;
+            font-family: 'Cinzel Decorative', cursive;
+        }
+        .title {
+            font-family: 'Cinzel Decorative', cursive; font-size: 2.6rem; text-align: center;
+            margin-bottom: 8px; background: linear-gradient(180deg, #f0d68a 0%, #c9a959 45%, #8b7a3c 100%);
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+            filter: drop-shadow(0 0 10px rgba(201,169,89,0.15));
+        }
+        .subtitle {
+            font-size: 1.1rem; color: #a09578; text-align: center; max-width: 650px;
+            margin-bottom: 28px; line-height: 1.9;
+        }
+
+        /* কার্ড */
+        .card {
+            background: rgba(15, 22, 35, 0.75); backdrop-filter: blur(14px);
+            border: var(--border); border-radius: var(--radius); padding: 28px 25px;
+            margin: 12px; box-shadow: var(--shadow); transition: var(--transition);
+        }
+        .card:hover {
+            border-color: rgba(201,169,89,0.6); transform: translateY(-4px);
+            box-shadow: 0 20px 45px rgba(0,0,0,0.5), 0 0 25px rgba(201,169,89,0.06);
+        }
+        .card-glass { background: rgba(255,250,240,0.03); backdrop-filter: blur(20px); }
+
+        .btn {
+            background: linear-gradient(135deg, #c9a959, #8b7a3c); border: none;
+            padding: 13px 30px; margin: 7px; font-size: 0.95rem; font-weight: 700;
+            border-radius: 50px; cursor: pointer; transition: var(--transition); color: #0a1628;
+            text-decoration: none; display: inline-block; font-family: 'Cinzel Decorative', cursive;
+            letter-spacing: 1px; box-shadow: 0 6px 18px rgba(201,169,89,0.2);
+        }
+        .btn:hover {
+            transform: translateY(-3px) scale(1.03);
+            box-shadow: 0 12px 28px rgba(201,169,89,0.35);
+        }
+        .btn-outline {
+            background: transparent; border: 2px solid var(--gold); color: #f0d68a;
+            box-shadow: none;
+        }
+        .btn-outline:hover { background: rgba(201,169,89,0.1); }
+
+        /* হিরো */
+        #home {
+            background: radial-gradient(ellipse at 50% 25%, #0a1a2a 0%, #050a14 65%);
+            min-height: 100vh; display: flex; flex-direction: column; align-items: center;
+            justify-content: center; position: relative; overflow: hidden;
+        }
+        .compass {
+            position: absolute; font-size: 10rem; opacity: 0.08; top: 10%; right: 10%;
+            animation: spinSlow 30s linear infinite;
+        }
+        @keyframes spinSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+        .hero-ship { font-size: 7rem; filter: drop-shadow(0 0 30px #c9a959); animation: float 3s ease-in-out infinite; }
+        @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
+
+        /* মানচিত্র */
+        .map-container {
+            position: relative; width: 100%; max-width: 900px; height: 350px;
+            background: rgba(20,28,40,0.8); border-radius: var(--radius); border: var(--border);
+            margin: 20px auto; overflow: hidden;
+        }
+        .map-point {
+            position: absolute; width: 38px; height: 38px; border-radius: 50%;
+            background: rgba(201,169,89,0.5); border: 2px solid #f0d68a;
+            cursor: pointer; display: flex; align-items: center; justify-content: center;
+            font-size: 1.2rem; transition: var(--transition); z-index: 5;
+        }
+        .map-point:hover { transform: scale(1.4); background: #c9a959; }
+
+        /* টাইমলাইন */
+        .timeline-scroll {
+            display: flex; overflow-x: auto; padding: 25px 10px; gap: 16px;
+            max-width: 1200px; margin: 20px auto; scrollbar-width: thin;
+            scrollbar-color: var(--gold) transparent;
+        }
+        .tl-node {
+            min-width: 150px; background: rgba(18,25,35,0.8); border: 1px solid rgba(201,169,89,0.3);
+            border-radius: 16px; padding: 18px 14px; text-align: center; flex-shrink: 0;
+            transition: var(--transition);
+        }
+        .tl-node:hover { border-color: var(--gold); transform: translateY(-5px); }
+        .tl-year { font-family: 'Cinzel Decorative', cursive; font-size: 1.6rem; color: #f0d68a; }
+
+        /* মেমোরি */
+        .memory-grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 18px; max-width: 1100px; margin: 25px auto;
+        }
+        .room {
+            background: linear-gradient(145deg, #1e2a3a, #101a28); border: 2px solid #2e4a5a;
+            border-radius: 18px; padding: 25px 15px; text-align: center; cursor: pointer;
+            transition: var(--transition); position: relative; overflow: hidden;
+        }
+        .room::after {
+            content: ''; position: absolute; inset: 0; background: radial-gradient(circle at center, rgba(201,169,89,0.05) 0%, transparent 70%);
+            opacity: 0; transition: 0.5s;
+        }
+        .room:hover::after { opacity: 1; }
+        .room:hover { border-color: var(--gold); transform: translateY(-6px); box-shadow: 0 20px 40px rgba(0,0,0,0.6); }
+        .room-icon { font-size: 2.8rem; margin-bottom: 8px; }
+        .room h3 { color: #f0d68a; font-family: 'Cinzel Decorative', cursive; font-size: 1rem; }
+
+        /* টেবিল */
+        .compare-table {
+            width: 100%; max-width: 800px; border-collapse: collapse; margin: 20px auto;
+        }
+        .compare-table th, .compare-table td {
+            border: 1px solid rgba(201,169,89,0.3); padding: 13px 16px; text-align: center;
+        }
+        .compare-table th {
+            background: rgba(201,169,89,0.15); font-family: 'Cinzel Decorative', cursive;
+            color: #f0d68a; font-size: 1rem;
+        }
+        .compare-table tr:hover td { background: rgba(201,169,89,0.05); }
+
+        /* মোডাল */
+        .modal-overlay {
+            position: fixed; inset: 0; background: rgba(5,10,16,0.9); z-index: 2000;
+            display: none; justify-content: center; align-items: center; padding: 20px;
+        }
+        .modal-overlay.active { display: flex; }
+        .modal-box {
+            background: #121e2a; border: 2px solid var(--gold); border-radius: var(--radius);
+            padding: 30px 25px; max-width: 600px; width: 100%; text-align: center;
+            position: relative; animation: modalIn 0.35s ease; box-shadow: 0 25px 55px rgba(0,0,0,0.7);
+        }
+        @keyframes modalIn { from { transform: scale(0.8); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+        .modal-close {
+            position: absolute; top: 12px; right: 18px; font-size: 1.8rem; cursor: pointer;
+            color: var(--gold); background: none; border: none; transition: 0.3s;
+        }
+        .modal-close:hover { color: #e74c3c; transform: rotate(90deg); }
+        .modal-emoji { font-size: 4rem; margin: 8px 0; }
+
+        footer {
+            text-align: center; padding: 30px; background: #050a14;
+            border-top: 2px solid var(--gold); color: #7a7060; font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            .title { font-size: 2rem; }
+            .hero-ship { font-size: 5rem; }
+            .map-container { height: 260px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-pattern"></div>
+
+    <nav class="nav">
+        <div class="nav-inner">
+            <span class="nav-brand">🇪🇬 মিশরে ব্রিটিশ শাসন</span>
+            <div class="nav-links">
+                <a href="#home" class="active">🏛️ সূচনা</a>
+                <a href="#veiled">🎭 ছায়া প্রশাসন</a>
+                <a href="#economy">🌾 অর্থনীতি</a>
+                <a href="#suez">🚢 সুয়েজ</a>
+                <a href="#decline">📉 পতন</a>
+                <a href="#timeline">⏳ টাইমলাইন</a>
+                <a href="#memory">🧠 স্মৃতিপ্রাসাদ</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- হিরো -->
+    <section class="section" id="home">
+        <div class="compass">🧭</div>
+        <div class="hero-ship">🚢</div>
+        <span class="badge">Veiled Protectorate</span>
+        <h1 class="title" style="font-size:2.8rem;">মিশরে ব্রিটিশ প্রশাসন</h1>
+        <p class="subtitle">
+            ১৮৮২–১৯২২ — কাগজে খেদিভ, ক্ষমতায় ব্রিটিশ কনসাল জেনারেল।<br>
+            এটি ছিল এক <strong>ছায়া প্রশাসন</strong>, যেখানে মিশরের সার্বভৌমত্বের ভান রেখেই চলেছে প্রকৃত নিয়ন্ত্রণ।
+        </p>
+        <div style="margin-top:20px; display:flex; flex-wrap:wrap; justify-content:center; gap:10px;">
+            <a href="#veiled" class="btn">🎭 ছায়া প্রশাসন</a>
+            <a href="#economy" class="btn btn-outline">🌾 অর্থনীতি</a>
+            <a href="#suez" class="btn btn-outline">🚢 সুয়েজ খাল</a>
+            <a href="#memory" class="btn btn-outline">🧠 জাদুঘর</a>
+        </div>
+    </section>
+
+    <!-- ছায়া প্রশাসন -->
+    <section class="section" id="veiled">
+        <span class="badge">Veiled Protectorate</span>
+        <h2 class="title">🎭 ছায়া প্রশাসন ও লর্ড ক্রোমার</h2>
+        <div class="map-container">
+            <svg style="position:absolute; inset:0; width:100%; height:100%; pointer-events:none;" viewBox="0 0 900 300">
+                <rect x="30" y="40" width="840" height="230" fill="none" stroke="rgba(201,169,89,0.3)" stroke-width="1" rx="8"/>
+                <text x="450" y="28" fill="#d4b896" font-size="12" text-anchor="middle">মিশর ও সুয়েজ খাল</text>
+            </svg>
+            <div class="map-point" style="top:45%; left:50%;" onclick="openModal('cairo')">🏛️</div>
+            <div class="map-point" style="top:20%; left:62%;" onclick="openModal('suez')">🚢</div>
+            <p style="position:absolute; bottom:6px; left:50%; transform:translateX(-50%); color:#a09578; font-size:0.8rem;">📍 ক্লিক করো</p>
+        </div>
+        <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:20px; max-width:1100px; margin-top:20px;">
+            <div class="card glass-card" style="flex:1; min-width:260px;" onclick="openModal('cromer')">
+                <h3 style="color:#f0d68a;">👤 লর্ড ক্রোমার</h3>
+                <p>প্রথম ব্রিটিশ কনসাল জেনারেল (১৮৮৩–১৯০৭)। ২৪ বছর ধরে মিশরের প্রকৃত শাসক।</p>
+            </div>
+            <div class="card glass-card" style="flex:1; min-width:260px;" onclick="openModal('advisors')">
+                <h3 style="color:#f0d68a;">🕴️ ব্রিটিশ উপদেষ্টা</h3>
+                <p>প্রতিটি মন্ত্রণালয়ে মিশরীয় মন্ত্রী থাকলেও চূড়ান্ত সিদ্ধান্ত নিতেন ব্রিটিশ উপদেষ্টা।</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- অর্থনীতি -->
+    <section class="section" id="economy">
+        <span class="badge">Cotton & Irrigation</span>
+        <h2 class="title">🌾 অর্থনীতি ও কৃষি নীতি</h2>
+        <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:20px; max-width:1150px;">
+            <div class="card" style="flex:1; min-width:250px; text-align:center;">
+                <span style="font-size:3rem;">🌿</span>
+                <h3 style="color:#f0d68a;">তুলা চাষে জোর</h3>
+                <p>মিশরকে পরিণত করা হয় ব্রিটিশ তুলা শিল্পের 'কাঁচামাল সরবরাহকারী' দেশে। দীর্ঘ আঁশযুক্ত তুলা প্রধান ফসলে পরিণত হয়।</p>
+            </div>
+            <div class="card" style="flex:1; min-width:250px; text-align:center;">
+                <span style="font-size:3rem;">💧</span>
+                <h3 style="color:#f0d68a;">সেচ ব্যবস্থা</h3>
+                <p>নীল নদের ওপর পুরনো আসওয়ান বাঁধ (Aswan Low Dam) ও অসংখ্য খাল নির্মাণ করে সারা বছর চাষাবাদ নিশ্চিত করা হয়।</p>
+            </div>
+            <div class="card" style="flex:1; min-width:250px; text-align:center;">
+                <span style="font-size:3rem;">💰</span>
+                <h3 style="color:#f0d68a;">ঋণ ও বাজেট</h3>
+                <p>কঠোর আর্থিক নীতি গ্রহণ করে মিশরের বৈদেশিক ঋণের বোঝা কমানো হয়, যাতে আন্তর্জাতিক ঋণযোগ্যতা বৃদ্ধি পায়।</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- সুয়েজ খাল -->
+    <section class="section" id="suez">
+        <span class="badge">Lifeline of Empire</span>
+        <h2 class="title">🚢 সুয়েজ খালের গুরুত্ব</h2>
+        <p class="subtitle">ব্রিটেন থেকে ভারতের সংক্ষিপ্ততম জলপথ — ব্রিটিশ সাম্রাজ্যের ধমনী</p>
+        <div class="card glass-card" style="max-width:650px; text-align:center;">
+            <span style="font-size:5rem;">⚓</span>
+            <p>সুয়েজ খালের নিরাপত্তা ছিল ব্রিটিশ প্রশাসনের কেন্দ্রবিন্দু। ১৮৭৫ সালে ডিজরেলির শেয়ার ক্রয় থেকে শুরু করে ১৮৮২ সালের সামরিক দখল — সবই এই কৌশলগত জলপথকে ঘিরে।</p>
+            <button class="btn btn-outline btn-sm" onclick="openModal('suez-detail')">বিস্তারিত জানো</button>
+        </div>
+    </section>
+
+    <!-- পতন -->
+    <section class="section" id="decline">
+        <span class="badge">Nationalism & Independence</span>
+        <h2 class="title">📉 পতন ও স্বাধীনতা</h2>
+        <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:20px;">
+            <div class="card" style="flex:1; min-width:280px;">
+                <h3 style="color:#f0d68a;">🗣️ ১৯১৯-র বিপ্লব</h3>
+                <p>সা'দ জগলুল পাশার নেতৃত্বে তীব্র গণ-আন্দোলন। মিশরীয়রা ব্রিটিশ শাসনের অবসান চায়।</p>
+            </div>
+            <div class="card" style="flex:1; min-width:280px;">
+                <h3 style="color:#f0d68a;">📜 ১৯২২-র স্বাধীনতা</h3>
+                <p>ব্রিটেন শর্তসাপেক্ষে মিশরকে স্বাধীনতা দেয়, তবে সুয়েজ খালসহ কিছু ক্ষেত্রে প্রভাব বজায় রাখে।</p>
+            </div>
+        </div>
+        <table class="compare-table">
+            <tr><th>ইতিবাচক দিক</th><th>নেতিবাচক দিক</th></tr>
+            <tr><td>অর্থনীতি ও কর ব্যবস্থার আধুনিকায়ন</td><td>রাজনৈতিক স্বাধীনতা ও সার্বভৌমত্ব হারানো</td></tr>
+            <tr><td>নীল নদে বাঁধ ও সেচ ব্যবস্থার উন্নয়ন</td><td>তুলা চাষের ওপর অতিরিক্ত নির্ভরতা</td></tr>
+            <tr><td>প্রশাসনিক শৃঙ্খলা ও দুর্নীতি রোধ</td><td>শিক্ষা ও শিল্পায়নের প্রতি অবহেলা</td></tr>
+        </table>
+    </section>
+
+    <!-- টাইমলাইন -->
+    <section class="section" id="timeline">
+        <span class="badge">Chronology</span>
+        <h2 class="title">⏳ সময়রেখা</h2>
+        <div class="timeline-scroll">
+            <div class="tl-node"><div class="tl-year">১৮৮২</div>ব্রিটিশ দখল</div>
+            <div class="tl-node"><div class="tl-year">১৮৮৩</div>লর্ড ক্রোমার নিযুক্ত</div>
+            <div class="tl-node"><div class="tl-year">১৯০২</div>আসওয়ান বাঁধ সম্পন্ন</div>
+            <div class="tl-node"><div class="tl-year">১৯০৭</div>ক্রোমারের বিদায়</div>
+            <div class="tl-node"><div class="tl-year">১৯১৪</div>ব্রিটিশ প্রটেক্টরেট ঘোষণা</div>
+            <div class="tl-node" style="border-color:#e74c3c;"><div class="tl-year">১৯১৯</div>বিপ্লব</div>
+            <div class="tl-node"><div class="tl-year">১৯২২</div>স্বাধীনতা (শর্তাধীন)</div>
+        </div>
+    </section>
+
+    <!-- মেমোরি প্যালেস -->
+    <section class="section" id="memory">
+        <span class="badge">Memory Palace</span>
+        <h2 class="title">🧠 স্মৃতিপ্রাসাদ</h2>
+        <div class="memory-grid">
+            <div class="room" onclick="openMemory('cromer-room')">
+                <div class="room-icon">👤</div><h3>ক্রোমারের কক্ষ</h3><p>ছায়া শাসক</p>
+            </div>
+            <div class="room" onclick="openMemory('cotton-room')">
+                <div class="room-icon">🌿</div><h3>তুলার কক্ষ</h3><p>অর্থনৈতিক ভিত্তি</p>
+            </div>
+            <div class="room" onclick="openMemory('dam-room')">
+                <div class="room-icon">💧</div><h3>আসওয়ান বাঁধ</h3><p>সেচ বিপ্লব</p>
+            </div>
+            <div class="room" onclick="openMemory('suez-room')">
+                <div class="room-icon">🚢</div><h3>সুয়েজ খাল</h3><p>সাম্রাজ্যের ধমনী</p>
+            </div>
+            <div class="room" onclick="openMemory('revolution-room')">
+                <div class="room-icon">✊</div><h3>১৯১৯ বিপ্লব</h3><p>জাতীয়তাবাদ</p>
+            </div>
+            <div class="room" onclick="openMemory('independence-room')">
+                <div class="room-icon">🇪🇬</div><h3>স্বাধীনতা ১৯২২</h3><p>শর্তাধীন স্বাধীনতা</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- মোডাল -->
+    <div class="modal-overlay" id="modal">
+        <div class="modal-box">
+            <button class="modal-close" onclick="closeModal()">✖</button>
+            <div class="modal-emoji" id="modalEmoji"></div>
+            <h2 id="modalTitle" style="color:#f0d68a;"></h2>
+            <p id="modalBody" style="font-size:1.05rem; line-height:2;"></p>
+        </div>
+    </div>
+
+    <footer>
+        <p>🇪🇬 মিশরে ব্রিটিশ প্রশাসনিক ব্যবস্থা (১৮৮২–১৯২২) | ছায়া প্রশাসনের ইতিহাস</p>
+    </footer>
+
+    <script>
+        const modalInfo = {
+            cairo: { emoji:'🏛️', title:'কায়রো — কেন্দ্র', body:'ব্রিটিশ কনসাল জেনারেলের সদর দপ্তর। ক্রোমার এখান থেকেই পুরো মিশর নিয়ন্ত্রণ করতেন। খেদিভ ছিলেন নামমাত্র শাসক।' },
+            suez: { emoji:'🚢', title:'সুয়েজ খাল', body:'ভারতের পথে ব্রিটেনের প্রাণরেখা। খালের নিরাপত্তার জন্যই মিশরে ব্রিটিশ সেনা মোতায়েন রাখা হয়।' },
+            cromer: { emoji:'👤', title:'লর্ড ক্রোমার', body:'প্রকৃত নাম এভলিন বারিং। ২৪ বছর ধরে মিশরের অর্থনীতি, প্রশাসন ও পররাষ্ট্রনীতি নিয়ন্ত্রণ করেন। উচ্চশিক্ষার বিরোধী ছিলেন — ভয় ছিল শিক্ষিত মিশরীয়রা বিদ্রোহ করবে।' },
+            advisors: { emoji:'🕴️', title:'ব্রিটিশ উপদেষ্টা ব্যবস্থা', body:'প্রতিটি মন্ত্রণালয়ে একজন ব্রিটিশ উপদেষ্টা। মিশরীয় মন্ত্রী কেবল মুখ হিসেবে থাকতেন — নীতি নির্ধারণ করতেন ব্রিটিশরাই।' },
+            'suez-detail': { emoji:'⚓', title:'সুয়েজ খাল ও সাম্রাজ্য', body:'১৮৬৯ সালে খাল চালু হয়। ১৮৭৫ সালে ডিজরেলি শেয়ার কেনেন। ১৮৮২ সালে ব্রিটেন সরাসরি দখল করে। দ্বিতীয় বিশ্বযুদ্ধ পর্যন্ত এটি ব্রিটিশ সাম্রাজ্যের সবচেয়ে গুরুত্বপূর্ণ কৌশলগত পথ ছিল।' }
+        };
+
+        function openModal(key) {
+            const d = modalInfo[key];
+            if(!d) return;
+            document.getElementById('modalEmoji').textContent = d.emoji;
+            document.getElementById('modalTitle').textContent = d.title;
+            document.getElementById('modalBody').innerHTML = d.body;
+            document.getElementById('modal').classList.add('active');
+        }
+        function closeModal() { document.getElementById('modal').classList.remove('active'); }
+        document.getElementById('modal').addEventListener('click', function(e) { if(e.target===this) closeModal(); });
+        document.addEventListener('keydown', e => { if(e.key==='Escape') closeModal(); });
+
+        // মেমোরি রুম
+        window.openMemory = function(key) {
+            const rooms = {
+                'cromer-room': { emoji:'👤', title:'ক্রোমারের কক্ষ', body:'লর্ড ক্রোমার (এভলিন বারিং) — মিশরের ছায়া সম্রাট। ১৮৮৩-১৯০৭ পর্যন্ত ক্ষমতায়। তাঁর মতে মিশরীয়দের উচ্চশিক্ষা দেওয়া বিপজ্জনক।<br><br>🧠 মনে রাখো: "ক্রোমার — ২৪ বছর, ছায়া শাসক।"' },
+                'cotton-room': { emoji:'🌿', title:'তুলার কক্ষ', body:'ব্রিটিশরা মিশরকে গোটা ব্রিটিশ সাম্রাজ্যের তুলার খামারে পরিণত করে। দেশীয় খাদ্যশস্যের পরিবর্তে তুলা চাষে জোর দেওয়া হয়।<br><br>🧠 মনে রাখো: "তুলা — মিশরের অর্থনীতির একমাত্র ফসল।"' },
+                'dam-room': { emoji:'💧', title:'আসওয়ান বাঁধ কক্ষ', body:'১৯০২ সালে পুরনো আসওয়ান বাঁধ (Aswan Low Dam) সম্পন্ন হয়। এর ফলে সারা বছর নীল নদের পানি ধরে রেখে তুলা চাষ সম্ভব হয়।<br><br>🧠 মনে রাখো: "আসওয়ান — সেচ, তুলা, ব্রিটিশ স্বার্থ।"' },
+                'suez-room': { emoji:'🚢', title:'সুয়েজ খাল কক্ষ', body:'ব্রিটেনের ভারত পথ। খালের নিয়ন্ত্রণ হারানো মানে সাম্রাজ্যের পতন। তাই ১৮৮২ সালের দখল থেকে শুরু করে ১৯৫৬ সাল পর্যন্ত ব্রিটিশ সেনা মিশরে অবস্থান করে।<br><br>🧠 মনে রাখো: "সুয়েজ — ব্রিটেনের শিরা-ধমনী।"' },
+                'revolution-room': { emoji:'✊', title:'১৯১৯ বিপ্লব কক্ষ', body:'সা\'দ জগলুল পাশার নেতৃত্বে সর্বাত্মক অসহযোগ আন্দোলন। মিশরীয় জাতীয়তাবাদ চূড়ান্ত রূপ নেয়। ব্রিটিশরা আন্দোলন দমন করতে ব্যর্থ হয়।<br><br>🧠 মনে রাখো: "১৯১৯ — মিশর জেগে ওঠে।"' },
+                'independence-room': { emoji:'🇪🇬', title:'স্বাধীনতা ১৯২২', body:'ব্রিটেন মিশরকে একতরফাভাবে স্বাধীনতা ঘোষণা করে — কিন্তু চারটি বিষয় (সুয়েজ খাল, প্রতিরক্ষা, বিদেশিদের সুরক্ষা, সুদান) নিজেদের হাতে রাখে। প্রকৃত স্বাধীনতা আসে ১৯৫২ সালের বিপ্লবের পর।<br><br>🧠 মনে রাখো: "১৯২২ — কাগজে স্বাধীন, বাস্তবে ব্রিটিশ প্রভাব।"' }
+            };
+            const d = rooms[key];
+            if(!d) return;
+            document.getElementById('modalEmoji').textContent = d.emoji;
+            document.getElementById('modalTitle').textContent = d.title;
+            document.getElementById('modalBody').innerHTML = d.body;
+            document.getElementById('modal').classList.add('active');
+        };
+
+        // নেভ স্ক্রল স্পাই
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if(target) target.scrollIntoView({behavior:'smooth', block:'start'});
+                document.querySelectorAll('.nav-links a').forEach(l=>l.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+        window.addEventListener('scroll', () => {
+            const sections = document.querySelectorAll('.section');
+            const links = document.querySelectorAll('.nav-links a');
+            let current = '';
+            sections.forEach(sec => { if(sec.getBoundingClientRect().top < 200) current = sec.id; });
+            links.forEach(link => {
+                link.classList.remove('active');
+                if(link.getAttribute('href') === '#'+current) link.classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>
